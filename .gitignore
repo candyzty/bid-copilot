@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+dist/
+*.zip
+*.pdf
+*.doc*
+*.xls*
+*.ppt*
+*.csv
+01-采购依据/
+02-参考资料/
+03-技术标成果/
+采购依据/
+参考资料/
