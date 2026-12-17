@@ -28,6 +28,7 @@ def build(dest):
                 raise ValueError('Check SKILL.md frontmatter')
             meta = ('slug: bid-copilot\n'
                     f'version: {version}\n'
+                    'homepage: https://github.com/candyzty/bid-copilot\n'
                     'displayName: Bid Copilot 投标协作助手\n'
                     'summary: 从采购依据和参考资料制作技术标、交互原型和数据设计，支持跨会话审阅与版本恢复。\n')
             data = (source[:4] + meta + source[4:]).encode()
