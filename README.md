@@ -2,7 +2,7 @@
 
 面向软件和信息系统技术标的 Codex 技能。将采购条款、业务场景、表字段、原型截图和验收用例按编号关联，保留每一轮的审阅范围与修改意见。
 
-**版本 0.1.0**　仓库仅存放技能源码、构建工具和虚构测试。实际项目请在仓库外单独建立。
+**版本 0.1.0**　SkillHub 发布标识为 `bid-copilot-cn`，本地 Codex 调用名为 `$bid-copilot`。　仓库仅存放技能源码、构建工具和虚构测试。实际项目请在仓库外单独建立。
 
 ## 快速开始
 
@@ -45,7 +45,7 @@ test ! -e "$dest/bid-copilot" && cp -R skills/bid-copilot "$dest/"
 ```sh
 python3 -m unittest discover -s tests -v
 python3 tools/build.py
-skillhub --skip-self-upgrade publish "dist/bid-copilot-$(cat VERSION).zip" --dry-run --json
+skillhub --skip-self-upgrade publish "dist/bid-copilot-cn-$(cat VERSION).zip" --dry-run --json
 ```
 
 升级时修改 VERSION，补充 CHANGELOG.md。新增技能文件时同步更新 tools/build.py 中的 FILES 清单。dist 下的 ZIP 和 SHA-256 校验文件由本地生成，未纳入 Git。构建不会修改 Codex 源文件，也不会上传发布包。

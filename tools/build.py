@@ -26,7 +26,7 @@ def build(dest):
             source = data.decode('utf-8')
             if not source.startswith('---\nname: bid-copilot\n'):
                 raise ValueError('Check SKILL.md frontmatter')
-            meta = ('slug: bid-copilot\n'
+            meta = ('slug: bid-copilot-cn\n'
                     f'version: {version}\n'
                     'homepage: https://github.com/candyzty/bid-copilot\n'
                     'displayName: Bid Copilot 投标协作助手\n'
@@ -34,7 +34,7 @@ def build(dest):
             data = (source[:4] + meta + source[4:]).encode()
         payload[name] = data
     dest.mkdir(exist_ok=True, parents=True)
-    package = dest / f'bid-copilot-{version}.zip'
+    package = dest / f'bid-copilot-cn-{version}.zip'
     with ZipFile(package, 'w') as z:
         for name, data in payload.items():
             info = ZipInfo(name)

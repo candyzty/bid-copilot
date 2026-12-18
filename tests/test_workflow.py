@@ -56,6 +56,6 @@ class Workflow(unittest.TestCase):
         self.assertEqual(first,build.build(self.root).read_bytes())
         with zipfile.ZipFile(archive) as z:
             self.assertEqual(set(z.namelist()),set(build.FILES))
-            self.assertIn(b'slug: bid-copilot',z.read('SKILL.md'))
+            self.assertIn(b'slug: bid-copilot-cn',z.read('SKILL.md'))
         self.assertEqual(original,(build.SOURCE / 'SKILL.md').read_bytes())
         self.assertNotIn(b'slug:',original)
